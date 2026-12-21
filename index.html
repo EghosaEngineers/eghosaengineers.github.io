@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0a">
+  <title>Eghosa Edigin · Bioengineering Portfolio</title>
+  <meta name="description" content="Eghosa Edigin is a bioengineering M.S. candidate at San Diego State University. Explore his biosensor research, medical device prototypes, MEMS analysis and biomanufacturing experience.">
+  <link rel="icon" href="assets/ee.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header">
+    <div class="wrap header-row">
+      <a class="logo" href="#home" aria-label="Eghosa Edigin home"><img src="assets/ee.svg" width="54" height="36" alt=""></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="iconbtn theme" id="theme" aria-label="Use light theme"><i data-icon="sun"></i></button>
+        <a class="btn small outline" href="#contact">Get in touch <i data-icon="arrow"></i></a>
+        <button class="iconbtn menu" aria-controls="nav" aria-label="Open menu" aria-expanded="false"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="home">
+      <section class="hero" aria-labelledby="name">
+        <div class="wrap intro">
+          <div class="hero-copy">
+            <div class="status"><span class="available"><b></b>Open to opportunities</span><span class="place"><i data-icon="pin"></i>San Diego, CA</span></div>
+            <h1 id="name">Eghosa <br>Edigin<span>.</span></h1>
+            <p class="role">Bioengineering M.S. Candidate</p>
+            <p class="intro-text">I design and test biomedical devices at San Diego State University and work in biomanufacturing at Bora Biologics.</p>
+            <div class="actions">
+              <a class="btn primary" href="#projects">View projects <i data-icon="down"></i></a>
+              <a class="btn outline" href="documents/Eghosa-Edigin-Resume.pdf" download>Résumé <i data-icon="download"></i></a>
+            </div>
+          </div>
+          <figure class="showcase" aria-label="Featured engineering work" aria-roledescription="carousel">
+            <div class="show-stage" id="show-stage"></div>
+            <figcaption>
+              <a id="featured-link" href="#project/biosensor" aria-live="polite"></a>
+              <div class="slide-arrows">
+                <button class="circle" data-shift="-1" aria-label="Previous featured image"><i data-icon="left"></i></button>
+                <button class="circle" data-shift="1" aria-label="Next featured image"><i data-icon="right"></i></button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="projects" class="wrap block">
+        <div class="sectiontop"><h2>Selected projects</h2>
+          <div id="filters" aria-label="Filter projects" role="group"></div>
+        </div>
+        <div class="grid" id="project-grid"></div>
+        <p class="sr" id="count" aria-live="polite"></p>
+        <a class="inline" href="documents/Eghosa-Edigin-Portfolio.pdf" download><i data-icon="download"></i>Download project portfolio <small>PDF · 4 pages</small></a>
+      </section>
+      <section id="experience" class="wrap block split">
+        <div><h2>Experience</h2><p class="lead">From cell culture to cleanroom fabrication.</p>
+          <div class="portraits">
+            <figure><img loading="lazy" src="assets/biologics.webp" alt="Eghosa wearing protective clothing in a cell culture cleanroom"><figcaption>Cell culture</figcaption></figure>
+            <figure><img loading="lazy" src="assets/nanofab.webp" alt="Eghosa inside the yellow-lit NanoFAB.SDSU cleanroom"><figcaption>NanoFAB.SDSU</figcaption></figure>
+          </div>
+        </div>
+        <div class="jobs">
+          <article><small>Sep 2026 – Present</small><h3>Graduate Researcher</h3><strong>NanoFAB.SDSU · San Diego State University</strong>
+            <p>My thesis brings together electrode design, microfluidic sample handling and fluorescence detection. I’m developing a cartridge to distinguish three biomarkers using a single fluorescence color.</p>
+            <a class="inline" href="#project/biosensor">Explore my thesis <i data-icon="right"></i></a>
+          </article>
+          <article><small>Sep 2022 – Present</small><h3>Manufacturing Associate II</h3><strong>Bora Biologics</strong>
+            <p>I work with manufacturing science and technology engineers to integrate 500 L and 2,000 L bioreactors. I check connector compatibility and tubing routes, troubleshoot equipment, revise procedures and train operators.</p>
+            <p>I started as a Manufacturing Associate I in 2022, working in mammalian cell culture and microbial fermentation. I moved into my current role in June 2025.</p>
+          </article>
+          <article><small>Jun – Sep 2021</small><h3>Project Intern</h3><strong>Tioga Research</strong>
+            <p>I compared materials and activation methods for drug delivery patches, gels and skin treatment devices, then documented the design options for the research team.</p>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="wrap block">
+        <div class="split">
+          <div><h2>About me</h2><p class="lead">I started in biology. My work now centers on the instruments that make biological measurements possible.</p></div>
+          <div class="bio">
+            <p>In manufacturing, I’ve seen how much a measurement can depend on details like tubing, connectors and the way a fluid path is assembled. That experience shapes the questions I ask when I design devices at a much smaller scale.</p>
+            <p>At SDSU, I’m studying bioinstrumentation. I’m interested in engineering roles where I can move between CAD, the lab bench and manufacturing to make devices and processes more reliable.</p>
+            <div class="degree"><b>M.S. Bioengineering · Bioinstrumentation</b><span>San Diego State University · Expected June 2027</span></div>
+            <div class="degree"><b>B.S. General Biology</b><span>University of California San Diego · June 2022</span></div>
+          </div>
+        </div>
+        <div class="skills">
+          <div><h3>Design &amp; modeling</h3><p>SolidWorks, CoventorWare, COMSOL Multiphysics, MATLAB, Arduino, Excel and Graphtec Studio</p></div>
+          <div><h3>Microfabrication</h3><p>Photolithography, mask layout, adhesive microchannels, vinyl cutting, electrode arrays and electrolytic pumping</p></div>
+          <div><h3>Biomanufacturing</h3><p>Bioreactors, single-use fluid paths, cell culture, fermentation, cGMP documentation and equipment troubleshooting</p></div>
+        </div>
+        <div class="credentials">
+          <img loading="lazy" src="assets/certificate.webp" alt="Eghosa receiving his entrepreneurship certificate at NanoFAB.SDSU">
+          <div><h3>Certifications &amp; training</h3>
+            <a href="documents/Lithography-IIA.pdf" download>Level IIA Lithography Certificate <i data-icon="download"></i><span>NanoFAB.SDSU · 2026 · PDF</span></a>
+            <div>Intelligent, Programmable Microfluidics and Field-Controlled Microsystems<span>Nexogen and San Diego State University · 2026</span></div>
+            <div>Entrepreneurial Foundations for Engineers<span>Nexogen and San Diego State University · 2026</span></div>
+            <div>Laboratory Chemical Safety<span>CITI Program · Valid through September 2029</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <article id="detail" tabindex="-1" class="wrap" hidden></article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-content">
+        <h2>Get in touch<span>.</span></h2>
+        <p>I’m open to roles in medical device development, biosensing and process engineering.</p>
+        <div class="contacts">
+          <a href="mailto:edigineghosa200@gmail.com">edigineghosa200@gmail.com</a>
+          <button class="iconbtn" id="copy" aria-label="Copy email address" title="Copy email address"><i data-icon="copy"></i></button>
+          <a href="https://www.linkedin.com/in/eghosaedigin/" rel="noopener" target="_blank">LinkedIn <i data-icon="arrow"></i></a>
+        </div>
+        <span id="copy-status" role="status"></span>
+      </div>
+      <div class="bottom"><span>© 2026 Eghosa Edigin</span><a href="#home">Back to top <i data-icon="up"></i></a></div>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-label="Enlarged project image"><button class="circle" aria-label="Close full image"><i data-icon="close"></i></button><figure></figure></dialog>
+  <script src="portfolio.js"></script>
+</body>
+</html>
